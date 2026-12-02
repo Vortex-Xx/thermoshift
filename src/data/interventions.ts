@@ -1,4 +1,4 @@
-import type { InterventionPlan, ScenarioPreset, ZoneConfig, ZoneId } from './types';
+import type { InterventionPlan, ScenarioPreset, ZoneConfig, ZoneId } from '../engine/types';
 
 /**
  * DEMONSTRATION ASSUMPTIONS — REPLACE WITH CALIBRATED FACTORY AUDIT DATA.

@@ -11,12 +11,6 @@ Worker safety (`WBGT <= 28°C`) is enforced as a **hard constraint** — never t
 
 ---
 
-## Screenshots
-
-> *Placeholder: Add screenshots of `/`, `/simulate` (Factory Digital Twin), `/compare` (Strategy A vs B & Pareto frontier), and `/report` (Print-ready Action Plan) here.*
-
----
-
 ## How It Works
 
 1. **Thermal Digital Twin (`src/engine/thermal.ts`)**: Models hourly indoor dry-bulb temperature, relative humidity, and solar roof radiant gain across three factory zones (**Sewing**, **Cutting**, **Ironing & Finishing**).
@@ -44,25 +38,7 @@ npm run build
 
 ---
 
-## Deploy to Vercel
-
-`vercel.json` is pre-configured with an SPA rewrite so all React Router paths (`/simulate`, `/compare`, `/report`) resolve cleanly:
-
-- **Framework Preset**: `Vite`
-- **Build Command**: `npm run build`
-- **Output Directory**: `dist`
-
----
-
 ## Limitations & Editable Assumptions
 
 - This is a **client-side demonstration model** using illustrative assumptions, not measured factory sensor data.
 - All thermal coefficients, equipment loads, intervention costs (BDT), and zone capacities are centralized and documented in [`src/data/interventions.ts`](src/data/interventions.ts) for calibration with real factory audit data.
-
----
-
-## Team
-
-- *Team Member 1 — Role / GitHub*
-- *Team Member 2 — Role / GitHub*
-- *Team Member 3 — Role / GitHub*
